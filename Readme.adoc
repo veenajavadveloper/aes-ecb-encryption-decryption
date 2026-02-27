@@ -1,0 +1,7 @@
+AES-ECB-ENCRYPTION-DECRYPTION 
+
+This kind of modules mainly used for  based encryption and decryption.
+
+Encrypts the message and decrypts with the same key.
+
+Not recomended to use. only used for educational and understanding puposes.
